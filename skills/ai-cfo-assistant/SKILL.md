@@ -14,6 +14,8 @@ metadata:
 
 # AI CFO Assistant - Tóm Tắt Dòng Tiền & Đối Chiếu Ngân Sách
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này hỗ trợ Giám đốc Tài chính (CFO) và bộ phận FP&A tổng hợp nhanh tình hình thanh khoản, lập **13-Week Cash Flow Forecast**, phân tích sai lệch **Budget vs. Actual (BvA)**, theo dõi **Burn Rate & Runway**, kiểm soát tuổi nợ **AR/AP** và tính toán các chỉ số tài chính cốt lõi cho doanh nghiệp SME/SaaS.
 
 ## Khi nào kích hoạt (When to Use)

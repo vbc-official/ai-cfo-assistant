@@ -1,12 +1,13 @@
 # AI CFO Assistant
 
-> **Tóm tắt dòng tiền và đối chiếu ngân sách.** - Dành cho **Giám đốc tài chính** | Phân nhóm: **Ưu tiên #10 (AI Business Assistant)** | Danh mục: `New Skills, Business, Data & Analytics`
+> **EN:** Summarize cash flow and budget variance reports | **VI:** Tóm tắt dòng tiền và đối chiếu ngân sách
+> **Target Users / Đối tượng:** CFOs / Giám đốc tài chính | **Group:** Priority #10 (AI Business Assistant) | **Categories:** `New Skills, Business, Data & Analytics`
 
-Tóm tắt dòng tiền và đối chiếu ngân sách.
+Summarize cash flow and budget variance reports. Tóm tắt dòng tiền và đối chiếu ngân sách.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Cần lập hoặc rà soát **Dự báo dòng tiền 13 tuần (13-Week Cash Flow Forecast)** để quản trị thanh khoản ngắn hạn.
 - Muốn thực hiện **Đối chiếu ngân sách (Budget vs. Actual - BvA)** theo tháng/quý và bóc tách nguyên nhân sai lệch (Variance Analysis).
@@ -14,7 +15,7 @@ Tóm tắt dòng tiền và đối chiếu ngân sách.
 - Cần rà soát **AR/AP Aging** (tuổi nợ phải thu / phải trả) và nhận diện rủi ro vốn lưu động (Working Capital).
 - Cần tính và giải thích các tỷ số tài chính SME/SaaS: **EBITDA Margin**, **Quick Ratio**, **DSO** (Days Sales Outstanding), **DPO** (Days Payable Outstanding).
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. **Lập Dự báo Dòng tiền 13 Tuần (13-Week Cash Flow Forecast)**:
 2. **Phân tích Sai lệch Ngân sách (Budget vs. Actual - BvA)**:
@@ -22,30 +23,30 @@ Tóm tắt dòng tiền và đối chiếu ngân sách.
 4. **Kiểm tra Tuổi nợ AR/AP & Vốn lưu động (Working Capital Alerts)**:
 5. **Tổng hợp Tỷ số Sức khỏe Tài chính & Khuyến nghị Hành động**:
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-cfo-assistant/SKILL.md](./skills/ai-cfo-assistant/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-cfo-assistant/references/templates.md](./skills/ai-cfo-assistant/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-cfo-assistant/SKILL.md](./skills/ai-cfo-assistant/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-cfo-assistant/references/templates.md](./skills/ai-cfo-assistant/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-cfo-assistant.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-cfo-assistant/` vào:
+### Antigravity (Plugin)
+Copy `ai-cfo-assistant/` into your plugins directory / Chép thư mục `ai-cfo-assistant/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-cfo-assistant\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-cfo-assistant/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-cfo-assistant/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-cfo-assistant/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

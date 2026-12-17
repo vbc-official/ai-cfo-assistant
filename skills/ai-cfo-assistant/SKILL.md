@@ -12,7 +12,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI CFO Assistant — Tóm Tắt Dòng Tiền & Đối Chiếu Ngân Sách
+# AI CFO Assistant - Tóm Tắt Dòng Tiền & Đối Chiếu Ngân Sách
 
 Skill này hỗ trợ Giám đốc Tài chính (CFO) và bộ phận FP&A tổng hợp nhanh tình hình thanh khoản, lập **13-Week Cash Flow Forecast**, phân tích sai lệch **Budget vs. Actual (BvA)**, theo dõi **Burn Rate & Runway**, kiểm soát tuổi nợ **AR/AP** và tính toán các chỉ số tài chính cốt lõi cho doanh nghiệp SME/SaaS.
 
@@ -36,7 +36,7 @@ Thu thập dữ liệu tài chính từ người dùng (bảng cân đối, sao 
    - *Smart Default*: Nếu chưa có lịch thu tiền theo tuần, phân bổ dòng tiền thu dựa trên DSO lịch sử (ví dụ: 60% thu trong tháng, 40% thu sau 30 ngày).
 3. **Bảng Ngân sách vs. Thực tế (Budget & Actuals)**: Số kế hoạch và số thực hiện theo từng khoản mục (Doanh thu, COGS, S&M, R&D, G&A).
    - *Smart Default*: Đặt ngưỡng cảnh báo sai lệch trọng yếu (Materiality Threshold) ở mức **±10%** hoặc vượt quá một giá trị tuyệt đối nhất định.
-4. **Bảng tuổi nợ (AR/AP Aging)**: Chia theo các nhóm `0–30 ngày`, `31–60 ngày`, `61–90 ngày`, `> 90 ngày`.
+4. **Bảng tuổi nợ (AR/AP Aging)**: Chia theo các nhóm `0-30 ngày`, `31-60 ngày`, `61-90 ngày`, `> 90 ngày`.
 5. **Loại hình doanh nghiệp (Business Model)**: SaaS/Subscription, Thương mại/Bán lẻ hay Sản xuất/Dịch vụ B2B để chọn bộ chỉ số chuẩn phù hợp.
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -59,13 +59,13 @@ Thực hiện tuần tự 5 bước phân tích tài chính sau:
    - Tính **DSO** = `(AR bình quân / Doanh thu tín dụng) × Số ngày kỳ` và **DPO** = `(AP bình quân / COGS) × Số ngày kỳ`; đánh giá Chu kỳ chuyển đổi tiền mặt.
 5. **Tổng hợp Tỷ số Sức khỏe Tài chính & Khuyến nghị Hành động**:
    - Tính **EBITDA Margin (%)** = `EBITDA / Doanh thu thuần` và **Quick Ratio** = `(Tiền + Tương đương tiền + Phải thu ngắn hạn) / Nợ ngắn hạn`.
-   - Đề xuất 3–5 đòn bẩy tài chính thực thi ngay trong 14 ngày (siết tín dụng AR, đàm phán giãn AP, cắt giảm chi phí không tạo doanh thu).
+   - Đề xuất 3-5 đòn bẩy tài chính thực thi ngay trong 14 ngày (siết tín dụng AR, đàm phán giãn AP, cắt giảm chi phí không tạo doanh thu).
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
 
 Trình bày báo cáo CFO bằng tiếng Việt chuẩn mực tài chính, súc tích và hướng hành động:
 1. **CFO Executive Snapshot**: 4 chỉ số sinh tồn ở đầu trang (Cash Balance, Net Burn/Free Cash Flow, Runway, Quick Ratio) kèm tín hiệu trạng thái.
-2. **13-Week Cash Flow Summary**: Bảng dòng tiền theo tuần (hoặc nhóm tuần trọng điểm W1–W4 chi tiết, W5–W13 theo khối) làm nổi bật tuần chạm đáy thanh khoản.
+2. **13-Week Cash Flow Summary**: Bảng dòng tiền theo tuần (hoặc nhóm tuần trọng điểm W1-W4 chi tiết, W5-W13 theo khối) làm nổi bật tuần chạm đáy thanh khoản.
 3. **Budget vs. Actual (BvA) Variance Table**: Bảng đối chiếu có cột Variance (VNĐ & %), trạng thái Favorable/Unfavorable và giải trình nguyên nhân.
 4. **AR/AP Aging & Working Capital Alerts**: Bảng phân nhóm tuổi nợ kèm DSO, DPO và danh sách tài khoản cần thu hồi/đàm phán gấp.
 5. **Action Plan (14-Day Liquidity & Margin Levers)**: Các hành động cụ thể kèm ước tính số tiền mặt giải phóng được.

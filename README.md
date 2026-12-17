@@ -1,6 +1,6 @@
-# AI CFO Assistant (`AI-48`)
+# AI CFO Assistant
 
-> **Tóm tắt dòng tiền và đối chiếu ngân sách.** — Dành cho **Giám đốc tài chính** | Phân nhóm: **Ưu tiên #10 (AI Business Assistant)** | Danh mục: `New Skills, Business, Data & Analytics`
+> **Tóm tắt dòng tiền và đối chiếu ngân sách.** - Dành cho **Giám đốc tài chính** | Phân nhóm: **Ưu tiên #10 (AI Business Assistant)** | Danh mục: `New Skills, Business, Data & Analytics`
 
 Tóm tắt dòng tiền và đối chiếu ngân sách.
 
@@ -24,8 +24,8 @@ Tóm tắt dòng tiền và đối chiếu ngân sách.
 
 ## Tài liệu bên trong
 
-- [skills/ai-cfo-assistant/SKILL.md](./skills/ai-cfo-assistant/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-cfo-assistant/references/templates.md](./skills/ai-cfo-assistant/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-cfo-assistant/SKILL.md](./skills/ai-cfo-assistant/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-cfo-assistant/references/templates.md](./skills/ai-cfo-assistant/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-cfo-assistant/` vào thư mục skills tương ứng
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

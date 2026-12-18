@@ -56,6 +56,14 @@ Copy `skills/ai-cfo-assistant/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Muốn thực hiện Đối chiếu ngân sách (Budget vs. Actual - BvA) theo tháng/quý và bóc tách nguyên nhân sai lệch (Variance Analysis)"*
 - *"Cần tính Gross/Net Burn Rate, Cash Runway (số tháng tiền mặt còn lại) theo các kịch bản tăng trưởng"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Summarize cash flow and budget variance reports
+- **Target Audience:** CFOs
+- **Operating Manual:** See [skills/ai-cfo-assistant/SKILL.md](./skills/ai-cfo-assistant/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-cfo-assistant to summarize cash flow and budget variance reports."*
+
 ---
 
 ## License / Giấy phép

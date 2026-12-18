@@ -1,7 +1,7 @@
 ---
 name: ai-cfo-assistant
 description: >-
-  Use when applying AI CFO Assistant: Tóm tắt dòng tiền, dự báo 13 tuần, đối chiếu ngân sách (Budget vs. Actual), tính Burn Rate/Runway và cảnh báo công nợ AR/AP. Kích hoạt khi Giám đốc tài chính hoặc chủ doanh nghiệp cần kiểm soát thanh khoản, phân tích sai lệch ngân sách và chỉ số sức khỏe tài chính.
+  Use when you need to summarize cash flow and budget variance reports | Kích hoạt khi cần tóm tắt dòng tiền và đối chiếu ngân sách.
 ---
 
 # AI CFO Assistant - Tóm Tắt Dòng Tiền & Đối Chiếu Ngân Sách

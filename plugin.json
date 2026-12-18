@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-cfo-assistant",
   "homepage": "https://github.com/vbc-official",
-  "description": "Summarize cash flow and budget variance reports. Tóm tắt dòng tiền và đối chiếu ngân sách. Target: CFOs / Giám đốc tài chính.",
+  "description": "Summarize cash flow and budget variance reports | Tóm tắt dòng tiền và đối chiếu ngân sách",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần lập hoặc rà soát Dự báo dòng tiền 13 tuần (13-Week Cash Flow Forecast) để quản trị thanh khoản ngắn hạn",

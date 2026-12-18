@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-cfo-assistant",
-  "homepage": "https://github.com/vbc-official/ai-cfo-assistant",
+  "homepage": "https://github.com/vbc-official",
   "description": "Summarize cash flow and budget variance reports. Tóm tắt dòng tiền và đối chiếu ngân sách. Target: CFOs / Giám đốc tài chính.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

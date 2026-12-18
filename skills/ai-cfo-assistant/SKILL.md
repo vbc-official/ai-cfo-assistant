@@ -1,15 +1,7 @@
 ---
 name: ai-cfo-assistant
-description: "Tóm tắt dòng tiền, dự báo 13 tuần, đối chiếu ngân sách (Budget vs. Actual), tính Burn Rate/Runway và cảnh báo công nợ AR/AP. Kích hoạt khi Giám đốc tài chính hoặc chủ doanh nghiệp cần kiểm soát thanh khoản, phân tích sai lệch ngân sách và chỉ số sức khỏe tài chính."
-metadata:
-  code: "AI-48"
-  title: "AI CFO Assistant"
-  group: "Có thể thu phí"
-  priority: 10
-  target_users: "Giám đốc tài chính"
-  score: null
-  menu_categories: ["New Skills", "Business", "Data & Analytics"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI CFO Assistant: Tóm tắt dòng tiền, dự báo 13 tuần, đối chiếu ngân sách (Budget vs. Actual), tính Burn Rate/Runway và cảnh báo công nợ AR/AP. Kích hoạt khi Giám đốc tài chính hoặc chủ doanh nghiệp cần kiểm soát thanh khoản, phân tích sai lệch ngân sách và chỉ số sức khỏe tài chính.
 ---
 
 # AI CFO Assistant - Tóm Tắt Dòng Tiền & Đối Chiếu Ngân Sách
